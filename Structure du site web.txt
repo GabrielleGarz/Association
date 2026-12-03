@@ -1,0 +1,51 @@
+Structure du site web
+
+
+1. Architecture globale (Menu principal) 
+
+Accueil
+├── 1. Formations & Certifications (Veille et comparatifs)
+│   ├── Parcours Gratuits & Finançables (POEC, POEI, MOOC, OpenClassrooms...)
+│   ├── Certifications Reconnues (ISTQB, PSPO, SQL/Data, Cybersécurité...)
+│   └── Fiches Métiers & Prérequis
+├── 2. Cours & Tutoriels (Bibliothèque pratique)
+│   ├── Informatique & Développement (Python, Git, Tests & Qualité logicielle)
+│   ├── Analyse de Données & BI (SQL, PostgreSQL, Power BI, BigQuery, Looker)
+│   └── Sécurité des Systèmes d'Information (Bonnes pratiques, réseau, audits)
+├── 3. Études de Cas & Projets (Mise en pratique)
+│   ├── Cas Pratiques Data & BI (Nettoyage, modélisation, tableaux de bord)
+│   ├── Cas Pratiques Sécurité & Qualité (Plans de test, analyse de risques)
+│   └── Jeux de Données & Exercices Corrigés (Quiz, défis techniques)
+├── 4. L'Association
+│   ├── Notre Mission & Valeurs
+│   ├── Adhérer / Contribuer (Lien HelloAsso ou formulaire)
+│   └── Actualités & Webinaires
+└── 5. Contact & Mentions Légales (Obligatoire)
+
+2. Détail du contenu par rubrique
+Page d'Accueil
+    • Bannière claire : Le nom de l'association, sa mission en une phrase (« Comprendre, pratiquer et s'orienter dans la Data, l'Informatique et la Cybersécurité ») et deux boutons d'action (Explorer les ressources / Voir les certifications).
+    • Accès direct par thème : Trois cartes cliquables (Informatique & QA, Analyse de Données, Sécurité) pour orienter immédiatement le visiteur.
+    • Dernières publications : Les 3 derniers tutoriels, fiches de certification ou études de cas ajoutés.
+Rubrique 1 : Formations & Certifications (Votre rôle d'information)
+Pour rendre cette rubrique utile sans vous perdre dans des mises à jour incessantes, structurez chaque fiche selon un modèle standard :
+    • Filtres simples : Gratuit / Payant / Finançable (France Travail, CPF), Niveau (Débutant, Intermédiaire, Avancé), Domaine.
+    • Structure d'une fiche formation ou certification :
+        ◦ Organisme et coût indicatif ;
+        ◦ Prérequis techniques ;
+        ◦ Compétences validées et format de l'examen (ex. : QCM ISTQB, projet soutenu) ;
+        ◦ L'avis de l'association : points forts, limites et conseils de préparation.
+Rubrique 2 : Cours & Tutoriels (Votre base de connaissances)
+Organisez les contenus par fiches pratiques courtes et actionnables :
+    • Informatique & Qualité : Bases de Python, gestion de versions avec Git/GitHub, rédaction de cahiers de recettes, automatisation de tests.
+    • Data & Business Intelligence : Requêtes SQL essentielles, modélisation relationnelle (PostgreSQL), création de mesures DAX et tableaux de bord (Power BI, Looker Studio).
+    • Sécurité : Hygiène numérique, gestion des accès et mots de passe, principes de sécurité réseau et protection des données (RGPD).
+    • Format idéal : Objectif du tutoriel, temps de lecture/réalisation, étapes numérotées avec blocs de code copiables, et erreurs fréquentes à éviter.
+Rubrique 3 : Études de Cas & Projets (La valeur ajoutée de l'association)
+C'est ce qui différencie votre association d'un simple annuaire de liens :
+    • Scénario réel anonymisé : Contexte métier (ex. : analyse de sinistres, suivi de bornes de recharge, audit d'anomalies de données, plan de test d'une application).
+    • Ressources téléchargeables : Fichiers CSV d'exemple, schémas de base de données, trames de documents.
+    • Démarche et correction commentée : Explication pas à pas de la méthodologie utilisée pour résoudre le problème, accompagnée de petits quiz d'auto-évaluation.
+Rubrique 4 : L'Association & Pied de page (Conformité)
+    • Page « Adhérer / Participer » : Présentation des modalités d'adhésion (même symbolique ou gratuite) et appel à contributions pour ceux qui souhaitent rédiger un tutoriel.
+    • Mentions légales (obligatoires en France) : Nom de l'association, adresse du siège social, numéro RNA, nom du directeur de la publication (le président) et coordonnées de l'hébergeur du site (ex. : GitHub, WordPress ou OVH).
