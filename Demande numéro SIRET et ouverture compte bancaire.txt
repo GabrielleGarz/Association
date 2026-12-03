@@ -1,0 +1,44 @@
+Une fois l'association déclarée, vous disposez de votre numéro RNA et de la parution au JOAFE. Vous pouvez alors ouvrir un compte bancaire et, si votre activité l'exige, demander un numéro SIRET. Ces deux démarches sont indépendantes l'une de l'autre et peuvent être menées en parallèle.
+
+AssoConnect+ 1
+1. Demander un numéro SIRET (si nécessaire)
+L'immatriculation au répertoire Sirene (qui délivre les numéros SIREN et SIRET) est gratuite et n'est pas systématique à la création. Elle devient indispensable dans trois cas :
+    • demande de subventions publiques (État, collectivités territoriales, établissements publics) ;
+    • embauche de personnel salarié ; 
+      Associations.gouv
+    • exercice d'activités soumises à la TVA ou à l'impôt sur les sociétés.
+Procédure selon votre situation
+    1. Association non employeur et non soumise aux impôts commerciaux (cas le plus fréquent pour une demande de subvention) :
+        ◦ Connectez-vous sur Le Compte Asso avec votre compte personnel et rattachez l'association grâce à son numéro RNA.
+        ◦ Cliquez sur « Demander l'attribution d'un n° Siret », vérifiez l'objet social et l'activité principale, renseignez l'adresse de correspondance, puis transmettez bien la demande (une demande restée « en cours de saisie » n'est pas traitée). 
+          Associations.gouv
+        ◦ L'INSEE attribue les numéros (SIREN, SIRET et code APE) et vous pouvez télécharger gratuitement l'avis de situation Sirene comme justificatif. 
+          Associations.gouv
+    2. Association qui va employer un salarié :
+        ◦ La démarche s'effectue auprès de l'URSSAF dont dépend le siège social (notamment via le portail des formalités / URSSAF associations employeurs), qui ouvre le compte employeur et transmet la demande à l'INSEE.
+          LegalPlace
+    3. Association soumise à la TVA ou à l'impôt sur les sociétés :
+        ◦ La demande s'adresse au Service des Impôts des Entreprises (SIE) compétent pour le siège social, généralement accompagnée du formulaire cerfa M0 Asso (n° 15909) et des justificatifs d'existence (statuts, parution JOAFE).
+          LegalPlace
+2. Ouvrir un compte bancaire associatif
+Bien qu'aucun texte n'impose formellement un compte séparé pour toute association, en ouvrir un au nom de l'association est vivement conseillé pour séparer les fonds associatifs des finances personnelles, obtenir un RIB (indispensable pour les subventions ou encaissements) et sécuriser la gestion des dirigeants. 
+AssoConnect
+Étapes et pièces à préparer
+    1. Vérifier l'habilitation bancaire :
+        ◦ Assurez-vous que vos statuts ou le procès-verbal de l'assemblée constitutive (ou d'une réunion du bureau) désignent clairement le ou les dirigeants autorisés à ouvrir et faire fonctionner le compte (souvent le président ou le trésorier, seul ou conjointement).
+          AssoConnect
+    2. Rassembler le dossier demandé par la banque :
+        ◦ Statuts datés et signés. 
+          LegalPlace
+        ◦ Récépissé de déclaration délivré par l'administration et extrait de publication au JOAFE. 
+          AssoConnect
+        ◦ Procès-verbal de l'assemblée constitutive (et, le cas échéant, délibération autorisant l'ouverture du compte et désignant les signataires). 
+          AssoConnect
+        ◦ Pièce d'identité en cours de validité et justificatif de domicile pour chaque personne habilitée à agir sur le compte. 
+          AssoConnect
+        ◦ Justificatif de domiciliation du siège social si l'adresse n'est pas déjà attestée.
+    3. Choisir l'établissement :
+        ◦ Comparez les offres (banques mutualistes ou de proximité avec agence et dépôt d'espèces/chèques, banques en ligne ou comptes dédiés aux associations) en vérifiant les frais de tenue de compte, le coût des moyens de paiement et les conditions de gestion à plusieurs signatures.
+        ◦ Droit au compte : si une banque refuse l'ouverture sans motif légitime, demandez une attestation écrite de refus et saisissez gratuitement la Banque de France au titre du droit au compte pour qu'un établissement soit désigné. 
+          AssoConnect
+

@@ -1,0 +1,23 @@
+Proposition de nom de l’association
+1. Positionnement pédagogique et accessible (partage, vulgarisation, entraide)
+    • Data & Cyber Lab — Moderne, dynamique, évoque la pratique et les études de cas.
+    • Passerelle Data & Sécurité — Met l'accent sur l'orientation vers les cours et certifications.
+    • L'Atelier Data & Cyber — Chaleureux, communautaire, idéal pour des tutoriels et exercices pratiques.
+    • Clés Numériques : Data & Sécurité — Évoque la compréhension et l'accès aux compétences clés.
+    • Horizons Data & Cyber — Valorise la découverte des parcours et la montée en compétences.
+2. Positionnement technique et structuré (expertise, méthodologie, veille)
+    • Observatoire Data, Code & Sécurité — Sérieux et crédible pour recenser et évaluer les formations et certifications.
+    • Nexus Data & Cyber — Court, percutant, symbolise le lien entre données, informatique et sécurité.
+    • Cercle Data & Cybersécurité — Institutionnel et fédérateur pour une communauté d'apprenants.
+    • Pôle Ressources Numériques (PRN) — Clair et descriptif pour une bibliothèque de tutoriels et cas pratiques.
+    • Cap sur la Data et la Sécurité — Direct, orienté progression et objectifs professionnels.
+3. Noms courts ou acronymes (pratiques pour le logo et l'URL)
+    • A.I.D.S.I. — Association d'Information sur la Data et la Sécurité Informatique (attention toutefois au sigle proche de l'acronyme anglais connu).
+    • A.P.D.S. — Association pour le Partage en Data et Sécurité.
+    • DataSecur'Asso — Explicite dès la lecture de l'adresse web (datasecurasso.fr).
+    • InfoDataCyber — Simple, descriptif et facile à retenir.
+    • EduDataCyber — Met immédiatement en avant la vocation éducative et documentaire.
+Trois vérifications rapides avant de valider le nom
+    1. Vérifier le répertoire RNA / JOAFE : Assurez-vous sur journal-officiel.gouv.fr qu'aucune association existante n'utilise exactement le même nom (pour éviter toute confusion).
+    2. Vérifier la base marques de l'INPI : Contrôlez sur data.inpi.fr que le nom n'est pas déjà déposé en tant que marque dans le domaine de la formation ou de l'informatique.
+    3. Vérifier la disponibilité du domaine : Testez dès maintenant la disponibilité du nom en .fr ou .org (sans accents ni caractères spéciaux) afin que le titre des statuts corresponde à l'adresse du site.

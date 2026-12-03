@@ -1,0 +1,21 @@
+Pour déclarer votre association via le téléservice en ligne e-création (accessible depuis service-public.fr / LeCompteAsso), vous devez réunir plusieurs informations et deux pièces justificatives principales au format PDF (généralement limité à 5 Mo par fichier).
+1. Les deux pièces justificatives obligatoires (en PDF)
+    • Les statuts datés et signés : ils doivent porter la mention « Lu et approuvé » et être signés par au moins deux personnes chargées de l'administration (par exemple le président et le trésorier ou le secrétaire).
+    • Le procès-verbal (PV) de l'assemblée constitutive (ou un extrait) : il atteste de la création de l'association et de la désignation des dirigeants. Il doit être daté et signé par la personne qui effectue la démarche ou par les dirigeants désignés.
+(À noter : aucun justificatif d'identité ni justificatif de domicile des dirigeants n'est exigé lors de la déclaration initiale en ligne, sauf demande particulière du greffe en cas de doute.)
+2. Les informations à saisir dans le formulaire en ligne
+Préparez ces éléments avant de lancer la démarche :
+    • L'identité de l'association : son titre exact, son sigle éventuel et son objet social (repris fidèlement des statuts).
+    • L'adresse du siège social : adresse complète, code postal, commune, et éventuellement le nom du propriétaire ou de l'occupant si le siège est fixé au domicile d'un particulier, dans un local partagé ou chez un tiers.
+    • Les domaines d'activité et le public visé : catégories thématiques sélectionnées dans la nomenclature proposée par le formulaire pour qualifier l'action de l'association.
+    • La liste des personnes chargées de l'administration : pour chaque membre du bureau ou du conseil d'administration (président, trésorier, secrétaire), vous devez renseigner :
+        ◦ nom et prénom ;
+        ◦ profession ;
+        ◦ domicile (adresse complète) ;
+        ◦ nationalité.
+    • Les coordonnées de gestion : adresse e-mail et/ou numéro de téléphone pour recevoir le récépissé de déclaration, le numéro RNA et l'avis de publication au JOAFE.
+    • Le mandat (si vous déclarez pour un autre dirigeant) : si la personne qui remplit le formulaire n'est pas le président, elle doit disposer d'un mandat ou pouvoir signé l'autorisant à effectuer la déclaration.
+3. Ce que vous recevez après validation
+Une fois le dossier transmis, l'administration vérifie la conformité légale des pièces et vous adresse :
+    1. Le récépissé de création mentionnant votre numéro RNA (identifiant unique de l'association).
+    2. La référence de publication au JOAFE (Journal officiel des associations et fondations d'entreprise), qui marque l'acquisition de la personnalité juridique et de la capacité d'agir.

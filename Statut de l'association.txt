@@ -1,0 +1,67 @@
+
+STATUTS DE L'ASSOCIATION « [NOM DE L'ASSOCIATION] »
+Article 1 : Constitution et dénomination
+Il est fondé entre les adhérents aux présents statuts une association régie par la loi du 1er juillet 1901 et le décret du 16 août 1901, ayant pour titre : [Nom complet de l'association] (sigle éventuel : [Sigle]).
+Article 2 : Objet
+Cette association a pour objet la promotion, la vulgarisation et le partage de connaissances dans les domaines de l'informatique, de l'analyse de données (data analytics), de l'assurance qualité logicielle et de la sécurité des systèmes d'information.
+À cet effet, elle met en œuvre notamment les moyens d'action suivants :
+    • L'information et l'orientation : recenser, évaluer et diffuser auprès du public des informations sur les parcours de formation, cours et certifications professionnels ou académiques, gratuits ou payants ;
+    • La mise à disposition de ressources numériques : concevoir, publier et héberger sur le site internet de l'association et ses supports numériques des contenus pédagogiques en accès libre ou réservé aux membres (cours, tutoriels, guides méthodologiques, études de cas pratiques, jeux de données d'entraînement, exercices et veille technologique) ;
+    • L'accompagnement et le partage d'expérience : organiser des ateliers, webinaires, conférences, groupes d'entraide, séances de mentorat ou d'entraînement technique (préparation aux certifications et aux entretiens métiers) ;
+    • La coopération : établir des partenariats avec tout organisme de formation, établissement d'enseignement, entreprise, collectivité ou autre association poursuivant des buts similaires ;
+    • Et plus généralement, toutes opérations économiques, juridiques, financières, mobilières ou immobilières pouvant se rattacher directement ou indirectement à l'objet social ou susceptibles d'en faciliter l'extension ou le développement, y compris l'organisation d'événements et la vente ponctuelle de produits ou services liés à ses activités.
+
+Article 3 : Siège social
+Le siège social est fixé à l'adresse suivante : [Adresse complète, code postal, ville].
+Il pourra être transféré par simple décision du Conseil d'Administration (ou du Bureau). La ratification par l'Assemblée Générale sera nécessaire.
+Article 4 : Durée
+La durée de l'association est illimitée (ou préciser une durée déterminée).
+Article 5 : Composition
+L'association se compose de :
+    • Membres fondateurs : personnes ayant participé à la constitution de l'association.
+    • Membres actifs ou adhérents : personnes qui s'engagent à participer au fonctionnement de l'association et à verser une cotisation annuelle.
+    • Membres d'honneur : personnes ayant rendu des services signalés à l'association ; ils sont dispensés de cotisation.
+    • Membres bienfaiteurs : personnes qui versent un droit d'entrée ou une cotisation supérieure à la cotisation ordinaire.
+Article 6 : Admission et adhésion
+Pour faire partie de l'association, il faut adhérer aux présents statuts et s'acquitter de la cotisation dont le montant est fixé annuellement par l'Assemblée Générale.
+Le Bureau (ou le Conseil d'Administration) statue, lors de chacune de ses réunions, sur les demandes d'admission présentées (mention facultative si l'adhésion est libre).
+Article 7 : Radiation
+La qualité de membre se perd par :
+    • La démission adressée par écrit au Président ;
+    • Le décès ;
+    • La radiation prononcée par le Bureau (ou le Conseil d'Administration) pour non-paiement de la cotisation ou pour motif grave, l'intéressé ayant été invité à fournir des explications devant le Bureau et/ou par écrit.
+Article 8 : Ressources
+Les ressources de l'association comprennent :
+    • Le montant des droits d'entrée et des cotisations ;
+    • Les subventions de l'État, des collectivités territoriales et des établissements publics ;
+    • Les dons manuels et le mécénat ;
+    • Les recettes provenant des manifestations organisées ou des prestations fournies par l'association (billetterie, ventes, ateliers) ;
+    • Toutes les ressources autorisées par les lois et règlements en vigueur.
+Article 9 : Assemblée Générale Ordinaire
+L'Assemblée Générale Ordinaire comprend tous les membres de l'association à quelque titre qu'ils soient. Elle se réunit chaque année au cours du mois de [Mois, ex : janvier ou septembre].
+Quinze jours au moins avant la date fixée, les membres de l'association sont convoqués par les soins du Secrétaire (par courrier électronique ou postal). L'ordre du jour figure sur les convocations.
+Le Président, assisté des membres du Bureau, préside l'assemblée et expose la situation morale ou l'activité de l'association. Le Trésorier rend compte de sa gestion et soumet les comptes annuels (bilan, compte de résultat et annexe) à l'approbation de l'assemblée.
+Les décisions sont prises à la majorité des voix des membres présents ou représentés. Il est procédé, après épuisement de l'ordre du jour, au renouvellement des membres sortants du Bureau.
+(Option recommandée) : Les réunions de l'Assemblée Générale peuvent se tenir en présentiel ou par visioconférence. 
+Article 10 : Assemblée Générale Extraordinaire
+Si besoin est, ou sur la demande de la moitié plus un des membres inscrits, le Président peut convoquer une Assemblée Générale Extraordinaire, suivant les modalités prévues aux présents statuts et uniquement pour modification des statuts ou la dissolution de l'association.
+Les délibérations sont prises à la majorité des deux tiers des membres présents ou représentés.
+Article 11 : Le Bureau (Instance dirigeante)
+L'Assemblée Générale élit parmi ses membres un Bureau composé de :
+    • Un(e) Président(e) ;
+    • Un(e) Trésorier(ère) ;
+    • Un(e) Secrétaire (facultatif si l'association ne compte que deux dirigeants, le Président ou le Trésorier pouvant cumuler cette fonction).
+Les membres du Bureau sont élus pour une durée de [Nombre, ex : 1, 2 ou 3] an(s) et sont rééligibles.
+Le Bureau est investi des pouvoirs les plus étendus pour administrer l'association, dans les limites de son objet et sous réserve des pouvoirs attribués à l'Assemblée Générale. Le Président représente l'association dans tous les actes de la vie civile.
+Article 12 : Règlement intérieur
+Un règlement intérieur peut être établi par le Bureau, qui le fait alors approuver par l'Assemblée Générale. Ce règlement éventuel est destiné à fixer les divers points non prévus par les présents statuts, notamment ceux qui ont trait à l'administration interne de l'association.
+Article 13 : Dissolution
+En cas de dissolution prononcée selon les modalités prévues à l'article 10, un ou plusieurs liquidateurs sont nommés, et l'actif net, s'il y a lieu, est dévolu à un organisme ayant un but non lucratif conformément aux décisions de l'Assemblée Générale Extraordinaire qui statue sur la dissolution. L'actif net ne peut être dévolu à un membre de l'association, même partiellement, sauf reprise d'un apport. 
+Fait à [Ville], le [Date].
+Signatures de deux dirigeants minimum (précédées de la mention « Lu et approuvé ») :
+Le/La Président(e)
+[Prénom NOM]
+(Signature)
+Le/La Trésorier(ère) ou Secrétaire
+[Prénom NOM]
+(Signature)

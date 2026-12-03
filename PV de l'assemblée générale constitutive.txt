@@ -1,0 +1,51 @@
+
+PROCÈS-VERBAL DE L'ASSEMBLÉE GÉNÉRALE CONSTITUTIVE DE L'ASSOCIATION « [NOM DE L'ASSOCIATION] »
+Date : [Date, ex : 27 novembre 2026]
+Heure : [Heure, ex : 18h00]
+Lieu : [Adresse complète ou « En visioconférence »]
+Les membres fondateurs de l'association [Nom complet de l'association] se sont réunis en assemblée générale constitutive afin de créer l'association, d'adopter ses statuts et d'élire les membres de son bureau.
+1. Liste des membres fondateurs présents ou représentés
+Étaient présents :
+    • [Prénom NOM], né(e) le [Date de naissance] à [Lieu de naissance], de nationalité [Nationalité], demeurant au [Adresse complète], profession : [Profession] ;
+    • [Prénom NOM], né(e) le [Date de naissance] à [Lieu de naissance], de nationalité [Nationalité], demeurant au [Adresse complète], profession : [Profession] ;
+    • (Ajouter autant de lignes que nécessaire).
+(Optionnel) Étaient représentés : [Prénom NOM], représenté(e) par [Prénom NOM] en vertu d'un pouvoir régulier.
+2. Désignation du bureau de séance
+L'assemblée désigne [Prénom NOM] en qualité de président(e) de séance et [Prénom NOM] en qualité de secrétaire de séance.
+3. Adoption des statuts
+Le(La) président(e) de séance donne lecture du projet de statuts de l'association.
+Après discussion et examen article par article, l'assemblée adopte à l'unanimité (ou à la majorité de [nombre] voix pour, [nombre] contre, [nombre] abstentions) les statuts de l'association [Nom complet de l'association], tels qu'annexés au présent procès-verbal.
+4. Fixation du siège social
+L'assemblée confirme que le siège social de l'association est fixé à l'adresse suivante : [Adresse complète, code postal, ville].
+5. Élection des membres du bureau (instance dirigeante)
+L'assemblée procède à l'élection des membres du bureau pour une durée de [1, 2 ou 3] an(s). Sont élus à l'unanimité (ou à la majorité) :
+    • Président(e) :
+      Nom et prénom : [Prénom NOM]
+      Date et lieu de naissance : [Date] à [Lieu]
+      Nationalité : [Nationalité]
+      Adresse : [Adresse complète]
+      Profession : [Profession]
+    • Trésorier(ère) :
+      Nom et prénom : [Prénom NOM]
+      Date et lieu de naissance : [Date] à [Lieu]
+      Nationalité : [Nationalité]
+      Adresse : [Adresse complète]
+      Profession : [Profession]
+    • (Facultatif) Secrétaire :
+      Nom et prénom : [Prénom NOM]
+      Date et lieu de naissance : [Date] à [Lieu]
+      Nationalité : [Nationalité]
+      Adresse : [Adresse complète]
+      Profession : [Profession]
+Chacun des membres élus déclare accepter ces fonctions et n'être frappé d'aucune interdiction de gérer ou d'administrer une association.
+6. Pouvoirs pour les formalités de déclaration
+L'assemblée donne tous pouvoirs à [Prénom NOM, généralement le/la Président(e) ou le/la Secrétaire] à l'effet d'effectuer toutes les démarches et formalités de déclaration de l'association auprès des services compétents (téléservice en ligne e-création / greffe des associations), de recevoir le récépissé et le numéro RNA, et de procéder aux formalités nécessaires à l'ouverture d'un compte bancaire et à la mise en place des outils de l'association.
+L'ordre du jour étant épuisé, la séance est levée à [Heure de clôture].
+De tout ce que dessus, il a été dressé le présent procès-verbal, signé par les membres du bureau :
+Fait à [Ville], le [Date].
+Le/La Président(e) de séance
+[Prénom NOM]
+(Signature)
+Le/La Secrétaire de séance (ou Trésorier(ère))
+[Prénom NOM]
+(Signature)
